@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SnapCAD+ — VEX IQ CAD studio</title>
+<link rel="icon" href="logo.png" />
+  <script type="module" crossorigin src="./assets/index-DUykDx4H.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-l6TeLWlV.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand"><img src="logo.png" alt="" /><span>SnapCAD<b>+</b></span></div>
+    <nav class="group" id="fileBtns"></nav>
+    <span class="sep"></span>
+    <nav class="group" id="historyBtns"></nav>
+    <span class="sep"></span>
+    <nav class="group seg" id="toolBtns"></nav>
+    <span class="sep"></span>
+    <label class="sel" title="Grid snap"><span>Snap</span>
+      <select id="gridSel"><option value="32">1 hole (32)</option><option value="16">½ hole (16)</option><option value="8" selected>¼ hole (8)</option><option value="4">4</option><option value="1">Free (1)</option></select></label>
+    <label class="sel" title="Rotation snap"><span>Turn</span>
+      <select id="rotSel"><option value="90" selected>90°</option><option value="45">45°</option><option value="15">15°</option></select></label>
+    <span class="grow"></span>
+    <div id="peers"></div>
+    <nav class="group" id="collabBtns"></nav>
+    <nav class="group" id="slidesBtn"></nav>
+    <nav class="group" id="viewBtns"></nav>
+    <nav class="group" id="miscBtns"></nav>
+    <div id="usage" hidden title="Free browser time today. The desktop app has no limit."></div>
+  </header>
+
+  <aside id="left">
+    <div class="panelhead"><input id="search" type="search" placeholder="Search 400+ VEX IQ parts…" autocomplete="off" /></div>
+    <div id="cats"></div>
+    <div id="partGrid"></div>
+  </aside>
+
+  <main id="stage">
+    <div id="viewport"></div>
+    <div id="hint"></div>
+    <div id="loading"><img src="logo.png" alt="" /><div class="bar"><i></i></div><p>Loading the official VEX IQ parts library…</p></div>
+    <div id="toast"></div>
+  </main>
+
+  <aside id="right">
+    <div class="tabs"><button data-tab="inspect" class="on">Inspector</button><button data-tab="bom">Parts list</button></div>
+    <div id="inspect" class="tabbody"></div>
+    <div id="bom" class="tabbody" hidden></div>
+  </aside>
+</div>
+<div id="modal" hidden></div>
+<input type="file" id="fileIn" accept=".ldr,.mpd,.dat,.txt" hidden />
+</body>
+</html>
