@@ -4,9 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>SnapCAD+ — VEX IQ CAD studio</title>
+<meta name="description" content="SnapCAD+: A better version of something available — why not use our tools? Free VEX IQ CAD in your browser, plus Mac, Windows and Linux apps."/>
 <link rel="icon" href="logo.png" />
-  <script type="module" crossorigin src="./assets/index-DUykDx4H.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-l6TeLWlV.css">
+  <script type="module" crossorigin src="./assets/index-C6-4_h7s.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DsWNlngD.css">
 </head>
 <body>
 <div id="app">
@@ -28,7 +29,7 @@
     <nav class="group" id="slidesBtn"></nav>
     <nav class="group" id="viewBtns"></nav>
     <nav class="group" id="miscBtns"></nav>
-    <div id="usage" hidden title="Free browser time today. The desktop app has no limit."></div>
+    <div id="usage" hidden></div>
   </header>
 
   <aside id="left">
@@ -42,12 +43,15 @@
     <div id="hint"></div>
     <div id="loading"><img src="logo.png" alt="" /><div class="bar"><i></i></div><p>Loading the official VEX IQ parts library…</p></div>
     <div id="toast"></div>
+    <div id="animbar" hidden></div>
   </main>
 
   <aside id="right">
-    <div class="tabs"><button data-tab="inspect" class="on">Inspector</button><button data-tab="bom">Parts list</button></div>
+    <div class="tabs"><button data-tab="inspect" class="on">Inspector</button><button data-tab="bom">Parts list</button><button data-tab="comp">Competition</button><button data-tab="wires">Wires</button></div>
     <div id="inspect" class="tabbody"></div>
     <div id="bom" class="tabbody" hidden></div>
+    <div id="comp" class="tabbody" hidden></div>
+    <div id="wires" class="tabbody" hidden></div>
   </aside>
 </div>
 <div id="modal" hidden></div>

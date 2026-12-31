@@ -1,0 +1,18 @@
+0 FILE RackPinion.ldr
+0 Rack and pinion
+0 Name: RackPinion.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":11,"joints":[{"name":"pinion","file":"rackpinion.ldr","ref":"pinion.ldr","type":"rot","axis":"x","pivot":[0,-64,0]},{"name":"rack","file":"rackpinion.ldr","ref":"rack.ldr","type":"move","dir":[0,0,1]}],"keys":[{"t":0,"label":"Rack and pinion: turning becomes sliding","v":{"pinion":0,"rack":0}},{"t":3,"label":"Pinion turns → rack slides (one turn = 100 LDU ≈ 40 mm)","v":{"pinion":330,"rack":92.1533845053006}},{"t":4,"label":"Reverse","v":{"pinion":330,"rack":92.1533845053006}},{"t":9,"label":"Reverse","v":{"pinion":-330,"rack":-92.1533845053006}},{"t":11,"label":"Back to the middle","v":{"pinion":0,"rack":0}}]}
+1 7 0 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Rack.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Pinion.ldr
+1 72 26 -96 0 0 1 0 0 0 -1 -1 0 0 228-2500-004
+1 72 -42 -96 0 0 1 0 0 0 -1 -1 0 0 228-2500-004
+
+0 FILE Pinion.ldr
+1 4 -8 -64 0 0 0 1 0 1 0 -1 0 0 228-2500-213
+1 80 0 -64 0 0 0 1 0 1 0 -1 0 0 228-2500-075
+
+0 FILE Rack.ldr
+1 14 0 -32 -80 1 0 0 0 1 0 0 0 1 228-2500-216
+1 14 0 -32 80 1 0 0 0 1 0 0 0 1 228-2500-216

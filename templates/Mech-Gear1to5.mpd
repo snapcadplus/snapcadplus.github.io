@@ -1,0 +1,16 @@
+0 FILE Gear1to5.ldr
+0 Gear ratio 5:1 (12T → 60T)
+0 Name: Gear1to5.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":9,"joints":[{"name":"axleA","file":"gear1to5.ldr","ref":"axlea.ldr","type":"rot","axis":"y","pivot":[-16,0,-48]},{"name":"axleB","file":"gear1to5.ldr","ref":"axleb.ldr","type":"rot","axis":"y","pivot":[-16,0,48]}],"keys":[{"t":0,"label":"Gear ratio 5:1 (12T → 60T)","v":{"axleA":0,"axleB":0}},{"t":9,"label":"Driver turned 5× → output turned 1.00× (5:1 more torque)","v":{"axleA":1800,"axleB":-360}}]}
+1 7 0 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 AxleA.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 AxleB.ldr
+
+0 FILE AxleA.ldr
+1 80 -16 -32 -48 1 0 0 0 0 -1 0 1 0 228-2500-074
+1 4 -16 -18 -48 1 0 0 0 0 -1 0 1 0 228-2500-213
+
+0 FILE AxleB.ldr
+1 80 -16 -32 48 1 0 0 0 0 -1 0 1 0 228-2500-074
+1 73 -16 -18 48 1 0 0 0 0 -1 0 1 0 228-2500-215

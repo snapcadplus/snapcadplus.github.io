@@ -1,0 +1,17 @@
+0 FILE CrownGear.ldr
+0 Crown gear: 90° turn
+0 Name: CrownGear.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":9,"joints":[{"name":"crown","file":"crowngear.ldr","ref":"crown.ldr","type":"rot","axis":"y","pivot":[-16,0,-16]},{"name":"spur","file":"crowngear.ldr","ref":"spur.ldr","type":"rot","axis":"x","pivot":[0,-64,-16]}],"keys":[{"t":0,"label":"Crown gear: turn the drive 90°","v":{"spur":0,"crown":0}},{"t":9,"label":"Horizontal 12T turned 3× → crown gear turned 1× around a vertical axle","v":{"spur":1080,"crown":-360}}]}
+1 7 0 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Crown.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Spur.ldr
+1 72 70 -96 -16 0 1 0 0 0 -1 -1 0 0 228-2500-004
+
+0 FILE Crown.ldr
+1 73 -16 -26 -16 1 0 0 0 0 -1 0 1 0 228-2500-218
+1 80 -16 -46 -16 1 0 0 0 0 -1 0 1 0 228-2500-075
+
+0 FILE Spur.ldr
+1 4 16 -64 -16 0 0 1 0 1 0 -1 0 0 228-2500-213
+1 80 54 -64 -16 0 0 1 0 1 0 -1 0 0 228-2500-075

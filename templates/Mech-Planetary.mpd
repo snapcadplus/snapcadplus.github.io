@@ -1,0 +1,31 @@
+0 FILE Planetary.ldr
+0 Planetary gearset 5:1
+0 Name: Planetary.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":10,"joints":[{"name":"sun","file":"planetary.ldr","ref":"sun.ldr","type":"rot","axis":"y","pivot":[0,0,0]},{"name":"ring","file":"planetary.ldr","ref":"ring.ldr","type":"rot","axis":"y","pivot":[0,0,0]},{"name":"planets","file":"planetary.ldr","ref":"planet1.ldr","type":"rot","axis":"y","pivot":[2.9391523179536475e-15,0,48]},{"name":"planets","file":"planetary.ldr","ref":"planet2.ldr","type":"rot","axis":"y","pivot":[-41.569219381653056,0,-24.000000000000007]},{"name":"planets","file":"planetary.ldr","ref":"planet3.ldr","type":"rot","axis":"y","pivot":[41.56921938165304,0,-24.00000000000002]}],"keys":[{"t":0,"label":"Planetary gearset: sun 12T, three 24T planets, 60T ring","v":{"sun":0,"planets":0,"ring":0}},{"t":10,"label":"Sun turned 5× → ring turned 1× the other way (5:1 in a small, round package)","v":{"sun":1800,"planets":-900,"ring":-360}}]}
+1 7 -64 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 7 64 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Sun.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Ring.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Planet1.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Planet2.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Planet3.ldr
+
+0 FILE Sun.ldr
+1 4 0 -18 0 1 0 0 0 0 -1 0 1 0 228-2500-213
+1 80 0 -46 0 1 0 0 0 0 -1 0 1 0 228-2500-075
+
+0 FILE Ring.ldr
+1 73 0 -18 0 1 0 0 0 0 -1 0 1 0 228-2500-247
+
+0 FILE Planet1.ldr
+1 14 0 -18 48 1 0 0 0 0 -1 0 1 0 228-2500-227
+1 80 0 -32 48 1 0 0 0 0 -1 0 1 0 228-2500-074
+
+0 FILE Planet2.ldr
+1 14 -41.569 -18 -24 1 0 0 0 0 -1 0 1 0 228-2500-227
+1 80 -41.569 -32 -24 1 0 0 0 0 -1 0 1 0 228-2500-074
+
+0 FILE Planet3.ldr
+1 14 41.569 -18 -24 1 0 0 0 0 -1 0 1 0 228-2500-227
+1 80 41.569 -32 -24 1 0 0 0 0 -1 0 1 0 228-2500-074

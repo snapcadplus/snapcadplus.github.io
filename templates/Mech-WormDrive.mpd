@@ -1,0 +1,18 @@
+0 FILE WormDrive.ldr
+0 Worm drive 36:1
+0 Name: WormDrive.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":10,"joints":[{"name":"gear","file":"wormdrive.ldr","ref":"gear.ldr","type":"rot","axis":"y","pivot":[-16,0,-48]},{"name":"worm","file":"wormdrive.ldr","ref":"worm.ldr","type":"rot","axis":"x","pivot":[0,-32,14]}],"keys":[{"t":0,"label":"Worm drive 36:1","v":{"worm":0,"gear":0}},{"t":10,"label":"The worm turned 9 times → the gear turned only a quarter turn (36:1, and it can't be back-driven)","v":{"worm":3240,"gear":-90}}]}
+1 7 0 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Gear.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Worm.ldr
+1 72 10 -96 14 0 1 0 0 0 -1 -1 0 0 228-2500-004
+1 72 -58 -96 14 0 1 0 0 0 -1 -1 0 0 228-2500-004
+
+0 FILE Gear.ldr
+1 73 -16 -24 -48 1 0 0 0 0 -1 0 1 0 228-2500-214
+1 80 -16 -46 -48 1 0 0 0 0 -1 0 1 0 228-2500-075
+
+0 FILE Worm.ldr
+1 4 -40 -32 14 0 0 1 0 1 0 -1 0 0 228-2500-219
+1 80 -16 -32 14 0 0 1 0 1 0 -1 0 0 228-2500-075

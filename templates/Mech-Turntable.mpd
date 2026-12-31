@@ -1,0 +1,14 @@
+0 FILE Turntable.ldr
+0 Turntable turret
+0 Name: Turntable.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":10,"joints":[{"name":"turn","file":"turntable.ldr","ref":"turret.ldr","type":"rot","axis":"y","pivot":[0,0,0]}],"keys":[{"t":0,"label":"Turntable turret","v":{"turn":0}},{"t":2.5,"label":"Swing left","v":{"turn":120}},{"t":3.2,"label":"Swing right","v":{"turn":120}},{"t":7,"label":"Swing right","v":{"turn":-120}},{"t":7.7,"label":"Back to centre","v":{"turn":-120}},{"t":10,"label":"Back to centre","v":{"turn":0}}]}
+1 7 0 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 72 0 -24 0 1 0 0 0 1 0 0 0 1 228-2500-195
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Turret.ldr
+
+0 FILE Turret.ldr
+1 15 0 -40 0 1 0 0 0 1 0 0 0 1 228-2500-194
+1 73 0 -56 112 1 0 0 0 1 0 0 0 1 228-2500-007-v2
+1 73 0 -72 160 1 0 0 0 1 0 0 0 1 228-2500-004
+1 4 0 -112 208 1 0 0 0 1 0 0 0 1 228-2500-500

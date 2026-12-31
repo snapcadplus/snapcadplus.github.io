@@ -1,0 +1,22 @@
+0 FILE GearCompound.ldr
+0 Compound gears 15:1
+0 Name: GearCompound.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":9,"joints":[{"name":"axleA","file":"gearcompound.ldr","ref":"axlea.ldr","type":"rot","axis":"y","pivot":[-16,0,-112]},{"name":"axleB","file":"gearcompound.ldr","ref":"axleb.ldr","type":"rot","axis":"y","pivot":[-16,0,-16]},{"name":"axleC","file":"gearcompound.ldr","ref":"axlec.ldr","type":"rot","axis":"y","pivot":[-16,0,48]}],"keys":[{"t":0,"label":"Compound gears 15:1","v":{"axleA":0,"axleB":0,"axleC":0}},{"t":9,"label":"Driver turned 6× → output turned 0.40× (15.0:1 more torque)","v":{"axleA":2160,"axleB":-432,"axleC":144.00000000000003}}]}
+1 7 0 -16 0 1 0 0 0 1 0 0 0 1 228-2500-045
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 AxleA.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 AxleB.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 AxleC.ldr
+
+0 FILE AxleA.ldr
+1 80 -16 -32 -112 1 0 0 0 0 -1 0 1 0 228-2500-074
+1 4 -16 -18 -112 1 0 0 0 0 -1 0 1 0 228-2500-213
+
+0 FILE AxleB.ldr
+1 80 -16 -46 -16 1 0 0 0 0 -1 0 1 0 228-2500-075
+1 73 -16 -18 -16 1 0 0 0 0 -1 0 1 0 228-2500-215
+1 14 -16 -36 -16 1 0 0 0 0 -1 0 1 0 228-2500-213
+
+0 FILE AxleC.ldr
+1 80 -16 -46 48 1 0 0 0 0 -1 0 1 0 228-2500-075
+1 73 -16 -36 48 1 0 0 0 0 -1 0 1 0 228-2500-214

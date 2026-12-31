@@ -1,0 +1,26 @@
+0 FILE FourBar.ldr
+0 Four-bar lift
+0 Name: FourBar.ldr
+0 Author: SnapCAD+
+0 !SNAPCAD_ANIM {"version":1,"duration":6,"joints":[{"name":"lift","file":"fourbar.ldr","ref":"arm1.ldr","type":"rot","axis":"z","pivot":[-160,-160,0]},{"name":"lift","file":"fourbar.ldr","ref":"arm2.ldr","type":"rot","axis":"z","pivot":[-160,-256,0]},{"name":"lift","file":"arm1.ldr","ref":"coupler.ldr","type":"rot","axis":"z","pivot":[64,-160,0],"sign":-1}],"keys":[{"t":0,"label":"Lowered","v":{"lift":18}},{"t":2.5,"label":"Lifting — the platform stays level","v":{"lift":-50}},{"t":3.5,"label":"Raised","v":{"lift":-50}},{"t":6,"label":"Lowering","v":{"lift":18}}]}
+1 7 0 -16 0 0 0 1 0 1 0 -1 0 0 228-2500-045
+1 72 -160 -144 0 1 0 0 0 0 -1 0 1 0 228-2500-007-v2
+1 72 -128 -144 0 1 0 0 0 0 -1 0 1 0 228-2500-007-v2
+1 0 -176 -256 0 1 0 0 0 0 1 0 -1 0 228-2560
+1 0 -160 -160 16 1 0 0 0 1 0 0 0 1 228-2500-086
+1 0 -160 -256 16 1 0 0 0 1 0 0 0 1 228-2500-086
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Arm1.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Arm2.ldr
+
+0 FILE Arm1.ldr
+1 15 -48 -160 16 0 0 1 1 0 0 0 1 0 228-2500-007-v2
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 Coupler.ldr
+
+0 FILE Arm2.ldr
+1 15 -48 -256 16 0 0 1 1 0 0 0 1 0 228-2500-007-v2
+
+0 FILE Coupler.ldr
+1 73 64 -192 0 1 0 0 0 0 -1 0 1 0 228-2500-004
+1 0 64 -160 16 1 0 0 0 1 0 0 0 1 228-2500-086
+1 0 64 -256 16 1 0 0 0 1 0 0 0 1 228-2500-086
+1 14 112 -112 0 1 0 0 0 1 0 0 0 1 228-2500-042
